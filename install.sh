@@ -14,6 +14,7 @@ TARGETS=(
     .config/autostart/org.freedesktop.problems.applet.desktop
     .config/autostart/imsettings-start.desktop
     .config/btop/btop.conf
+    .config/cliphist
     .config/fastfetch
     .config/fish
     .config/foot

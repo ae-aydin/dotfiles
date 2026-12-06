@@ -1,6 +1,7 @@
 #!/bin/bash
 # Clipboard history picker: cliphist entries in fuzzel, images shown with a thumbnail.
-thumbs="${XDG_CACHE_HOME:-$HOME/.cache}/cliphist-thumbs"
+# history and thumbnails live in RAM (XDG_RUNTIME_DIR), so both are gone after reboot/logout
+thumbs="$XDG_RUNTIME_DIR/cliphist-thumbs"
 mkdir -p "$thumbs"
 # thumbnails are cheap to rebuild, so just drop old ones instead of tracking deleted entries
 find "$thumbs" -type f -mtime +7 -delete
